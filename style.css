@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef1f4;
+  margin: 0;
+  padding: 40px;
+}
+
+.payroll-wrapper {
+  max-width: 900px;
+  margin: auto;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.input-panel {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.input-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+}
+
+.field-group label {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.field-group input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.calc-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #0d6efd;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.calc-btn:hover {
+  background: #0b5ed7;
+}
+
+.slip-card {
+  display: none;
+  margin-top: 30px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.slip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.exempt-status {
+  background: #198754;
+}
+
+.taxed-status {
+  background: #dc3545;
+}
+
+.employee-name {
+  margin: 15px 0;
+}
+
+.slip-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ddd;
+}
+
+.slip-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #198754;
+}

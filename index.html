@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Employee Payroll</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="payroll-wrapper">
+      <h1 class="app-title">Employee Payroll System</h1>
+
+      <section class="input-panel">
+        <div class="input-grid">
+          <div class="field-group">
+            <label>Employee Name</label>
+            <input type="text" id="empNameInput" />
+          </div>
+
+          <div class="field-group">
+            <label>Hourly Rate</label>
+            <input type="number" id="rateInput" />
+          </div>
+
+          <div class="field-group">
+            <label>Hours Worked</label>
+            <input type="number" id="hoursInput" />
+          </div>
+        </div>
+
+        <button class="calc-btn" onclick="runPayroll()">
+          Calculate Payroll
+        </button>
+      </section>
+
+      <section class="slip-card" id="slipCard">
+        <div class="slip-header">
+          <h2>Pay Slip</h2>
+          <span id="statusLabel" class="status-pill"></span>
+        </div>
+
+        <p class="employee-name">
+          Employee: <strong id="displayName"></strong>
+        </p>
+
+        <div class="slip-row">
+          <span>Gross Pay</span>
+          <span id="grossPay"></span>
+        </div>
+
+        <div class="slip-row">
+          <span>Tax (20%)</span>
+          <span id="taxPay"></span>
+        </div>
+
+        <div class="slip-row">
+          <span>SSS</span>
+          <span id="sssPay"></span>
+        </div>
+
+        <div class="slip-row">
+          <span>PhilHealth</span>
+          <span id="philHealthPay"></span>
+        </div>
+
+        <div class="slip-row">
+          <span>Pag-IBIG</span>
+          <span id="pagIbigPay"></span>
+        </div>
+
+        <div class="slip-total">
+          <span>Net Pay</span>
+          <span id="netPay"></span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
